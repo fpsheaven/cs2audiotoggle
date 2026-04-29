@@ -1,5 +1,7 @@
 # CS2 Audio Toggle
 
+<img width="493" height="293" alt="{C2910AF4-2275-4A7B-81A2-891411243939}" src="https://github.com/user-attachments/assets/c3fc6f23-81cc-49b3-96a7-4ee7749b6129" />
+
 CS2 Audio Toggle is a small Windows app from FPSHEAVEN that generates a Counter-Strike 2 audio-output toggle config.
 
 The app finds your Windows audio endpoints, shows their CS2-compatible output IDs, lets you choose two devices, and saves an `audio_toggle.cfg` file to your Desktop.
@@ -57,5 +59,3 @@ The first selected device is used as `audio_fake`. The second selected device is
 - The app does not automatically install files into your CS2 folder.
 - If Windows SmartScreen appears, that can happen with new unsigned apps.
 
-
-<img width="493" height="293" alt="{C2910AF4-2275-4A7B-81A2-891411243939}" src="https://github.com/user-attachments/assets/c3fc6f23-81cc-49b3-96a7-4ee7749b6129" />
